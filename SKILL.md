@@ -142,6 +142,5 @@ x last --reboot --json | jq '.[0:5]'
 
 ## Related
 
-- [Back to x-cmd Skill](../../SKILL.md)
 - [x-cmd last module](https://x-cmd.com/mod/last)
 - Native `last(1)` manual page
